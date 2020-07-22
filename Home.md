@@ -45,7 +45,7 @@ The EBRD-developed vision to achieve these objectives contains two primary point
 ## Additional Information
 ---
 
-* [GitHub repository](https://github.com/DPAteam/Kyrgyz-Republic-Open-Data-OCDS-Transformation-Analytics)
-* [Summary case study](https://github.com/DPAteam/Kyrgyz-Republic-Open-Data-OCDS-Transformation-Analytics/blob/master)
+* [GitHub repository](https://github.com/EBRD-KyrgyzRepublic-ODSMandPAPP/Kyrgyz-Republic-Open-Data-OCDS-Transformation-Analytics)
+* [Summary case study](https://github.com/EBRD-KyrgyzRepublic-ODSMandPAPP/Kyrgyz-Republic-Open-Data-OCDS-Transformation-Analytics)
 
 
