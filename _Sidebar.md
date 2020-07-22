@@ -17,5 +17,5 @@
   - [Other Reports](https://github.com/EBRD-KyrgyzRepublic-ODSMandPAPP/Kyrgyz-Republic-Open-Data-OCDS-Transformation-Analytics/wiki/Other-Reports)
 * [Open Data OCDS red flag application](https://github.com/EBRD-KyrgyzRepublic-ODSMandPAPP/Kyrgyz-Republic-Open-Data-OCDS-Transformation-Analytics/wiki/Home-page)
    - [Home page](https://github.com/EBRD-KyrgyzRepublic-ODSMandPAPP/Kyrgyz-Republic-Open-Data-OCDS-Transformation-Analytics/wiki/Home-page)
-   - [Statistics mode](https://github.com/EBRD-KyrgyzRepublic-ODSMandPAPP/DPAteam/Kyrgyz-Republic-Open-Data-OCDS-Transformation-Analytics/wiki/Statistics-mode)
+   - [Statistics mode](https://github.com/EBRD-KyrgyzRepublic-ODSMandPAPP/Kyrgyz-Republic-Open-Data-OCDS-Transformation-Analytics/wiki/Statistics-mode)
    - [Bookmarks page](https://github.com/EBRD-KyrgyzRepublic-ODSMandPAPP/Kyrgyz-Republic-Open-Data-OCDS-Transformation-Analytics/wiki/Bookmarks-page)
