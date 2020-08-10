@@ -12,7 +12,7 @@ The public procurement analytical and monitoring applications are based on [the 
 The data infrastructure includes retrieval of original data, its’ conversion to the OCDS structure and finally, storage of standardised as well as structured data in a dedicated centralised database. The core objective of developing a data infrastructure is to ensure that there is a single source of the structured public procurement data providing data evidence on public procurement processes and public contracts. Existing and future electronic government services and digital registers should be able to access all relevant public procurement data and to integrate it if needed for future e-government services, business intelligence as well as data monitoring tools.
 There are main components of the developed data infrastructure:
 * OCDS exporter Extract, Transform and Load (ETL) – is a middleware which carries out the process by which data is extracted from the data source (DB of the ePS), transformed – converted to the OCDS, and loaded to the OCDS database. Figure 2 depicts the ETL process.
-Figure 2 The ETL process: extract, transform and load.
 
+Figure 1 The ETL process: extract, transform and load
 
 ![Figure 1 The ETL process: extract, transform and load](https://github.com/EBRD-KyrgyzRepublic-ODSMandPAPP/Kyrgyz-Republic-Open-Data-OCDS-Transformation-Analytics/blob/master/Images/ETL.PNG)
