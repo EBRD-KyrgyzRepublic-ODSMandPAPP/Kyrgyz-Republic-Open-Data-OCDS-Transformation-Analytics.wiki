@@ -1,4 +1,5 @@
 ## Technological solution and implementation
+-----
 
 The EBRD has over 20 years of experience in supporting policy and regulatory reform in its countries of operation in their transition to market economies. The EBRD provides technical assistance to the legislators and regulators of its countries of operation with the creation and enhancement of legal and regulatory frameworks to support the modern digital economy. Working on promoting modern public procurement policy, the EBRD Legal Transition Programme is encouraging open competition, better access to procurement information and high levels of business participation in public tenders. More competition, better access and more participation can be achieved by transforming public procurement into digital service that removes or decreases barriers to entry, in particular for small and medium-sized enterprises (SMEs). However, for electronic procurement procedures to deliver the best value, a total switch to all-digital and all-online processes is required that is integrated with e-government services and provide for open access to procurement information and data-driven monitoring for all public procurement market stakeholders.
 
@@ -7,3 +8,4 @@ Within the EBRD technical cooperation projects, the civic lab of Transparency In
 The public procurement analytical and monitoring applications are based on the Open Contracting Data Standard  (OCDS), implemented in the existing eProcurement system to achieve a consistent and well-prescribed data structure for public procurement analysis and intended to improve data quality relating to public procurement and provide access to the procurement information processed by the national electronic procurement system. 
 
 ## Data extraction and transformation
+-----
