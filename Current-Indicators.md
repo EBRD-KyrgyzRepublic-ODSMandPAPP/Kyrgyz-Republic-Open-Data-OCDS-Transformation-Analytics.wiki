@@ -13,16 +13,22 @@ To develop Open Data OCDS Observer the Consultant adopted a proven approach to u
 
 | Dashboard title | Current Indicators   | 
 | :---                             |:---                | 
-|Dashboard purpose/problem statement |Presents information about public procurement market for the last week (seven days)|
-| List graphs displayed       | 1) Analytics for 7 days; 2)	Average number of lots in a procedure; 3) Average number of unique subject matters in a procedure; 4) Contracts’ value; 5) Number of published contracts; 6) Contracts by competitiveness; 7) Largest purchases made; 8) Requests for clarification for the last 7 days; 9) TOP-5 subject-matters|
-| List of tables displayed   | 1) TOP-10 Single Source Procurement Procedures; 2) Procedure of the week | 
+|Dashboard purpose/problem statement |Presents information about public procurement market for the last seven active days.|
+| List graphs displayed       | 1) TOP 10 Contracting authorities; 2) Share of non-competitive and competitive procedures; 3) Number of lots published; 
+4) Competition; 5) TOP 5 subject matter; 6) Number of requests for clarification; 7) Average number of lots per procedure; 8) Average number of unique subject matters of the procurement per procedure; 9) Value of published lots (KGS)|
+| List of values displayed   | 1) Value of completed procedures 2) Share of competitive/ non-competitive procedures| 
+| List of tables displayed   | 1) TOP-10 Single Source Procurement Procedures; 2) Procedure of the week| 
 | List of maps               | None    | 
-| List of KPIs are visualised    | 1) Number of contracting authorities with publications; 2) Number of suppliers having signed contracts; 3) Number of successfully concluded lots; 4) Average number of lots in the procedure; 5) Average number of unique subject-matter in a procedure; 6) Contracts value. * [KPI Methodology](https://github.com/DPAteam/Belarus-OCDS-Transformation-and-Analytics/blob/master/Documetation%20of%20the%20TC%20Deliverables/20181230_Belarus_WEB_KPI_Methodology-%20PP%20Reporting%20Module_Observer%20-En.pdf)| 
+| List of KPIs are visualised    | 1) Average number of lots per procedure; 2) Average number of unique subject matters of the procurement per procedure;
+3) Value of published lots (KGS); 4) Number of active contracting authorities; 5) Number of awarded suppliers; 6) Number of successfully concluded lots; 
+7) Procedure of the week; 8) Number of requests for clarification for the seven last days. * [KPI Methodology](https://my.huddle.net/workspace/36712039/files/#/folder/48300113/list)| 
 | List of tables displayed               | 1)	TOP-10 Single Source Procurement Procedures; 2)	Procedure of the week;| 
-| Filter parameters | None    | 
-| OCDS data required to produce the dashboard              | * [Information about participants](https://standard.open-contracting.org/latest/en/schema/reference/#parties) * [Tender section](https://standard.open-contracting.org/latest/en/schema/reference/#tender) * [Award section](https://standard.open-contracting.org/latest/en/schema/reference/#award) * [Contract section](https://standard.open-contracting.org/latest/en/schema/reference/#contract)| 
-| Intended user  | civil society; business; government, procuring entities, suppliers, bidders | 
+| Filter parameters | None (all information filtered for 7 active days by default)| 
+| OCDS data required to produce the dashboard              | *[Information about participants](https://standard.open-contracting.org/latest/en/schema/reference/#parties); *[The tender section](https://standard.open-contracting.org/latest/en/schema/reference/#tender)
+*[The award section](https://standard.open-contracting.org/latest/en/schema/reference/#award); *[The contract section](https://standard.open-contracting.org/latest/en/schema/reference/#contract); *[Information about lots](https://extensions.open-contracting.org/en/extensions/lots/v1.1.4/);
+*[Information about requests for clarification (enquiry)](https://extensions.open-contracting.org/en/extensions/enquiries/v1.1.4/); *[Information about bids](https://extensions.open-contracting.org/en/extensions/bids/v1.1.4/)| 
+| Intended user  | civil society, business, government, procuring entities, suppliers, bidders, NGO, media | 
 
 _Figure 1 National Public Procurement Portal Observer Current Indicators_
 
-![](https://github.com/DPAteam/Belarus-OCDS-Transformation-and-Analytics/blob/master/Figures/Observer_figures/Belarus%20Observer_pg1.png)
+![Observer Current Indicators](https://github.com/EBRD-KyrgyzRepublic-ODSMandPAPP/Kyrgyz-Republic-Open-Data-OCDS-Transformation-Analytics/blob/master/Images/Observer%20app/Observer_Home.png)
