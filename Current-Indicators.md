@@ -14,8 +14,8 @@ To develop Open Data OCDS Observer the Consultant adopted a proven approach to u
 | Dashboard title | Current Indicators   | 
 | :---                             |:---                | 
 |Dashboard purpose/problem statement |Presents information about public procurement market for the last seven active days.|
-| List graphs displayed       | 1) TOP 10 Contracting authorities; 2) Share of non-competitive and competitive procedures; 3) Number of lots published; 
-4) Competition; 5) TOP 5 subject matter; 6) Number of requests for clarification; 7) Average number of lots per procedure; 8) Average number of unique subject matters of the procurement per procedure; 9) Value of published lots (KGS)|
+| List graphs displayed       | 1) TOP 10 Contracting authorities; 2) Share of non-competitive and competitive procedures; 3) Number of lots published; 4) Competition; 5) TOP 5 subject matter; 6) Number of requests for clarification; 7) Average number of lots per procedure; 8) Average number of unique subject matters of the procurement per procedure; 9) Value of published lots (KGS)|
+
 | List of values displayed   | 1) Value of completed procedures 2) Share of competitive/ non-competitive procedures| 
 | List of tables displayed   | 1) TOP-10 Single Source Procurement Procedures; 2) Procedure of the week| 
 | List of maps               | None    | 
