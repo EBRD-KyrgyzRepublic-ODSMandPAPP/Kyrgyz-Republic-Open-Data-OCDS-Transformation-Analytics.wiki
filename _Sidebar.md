@@ -1,6 +1,6 @@
 ***WiKi***
 
-**[Home](https://github.com/DPAteam/Kyrgyz-Republic-Open-Data-OCDS-Transformation-Analytics/wiki)**
+**[Home](https://github.com/EBRD-KyrgyzRepublic-ODSMandPAPP/Kyrgyz-Republic-Open-Data-OCDS-Transformation-Analytics/wiki)**
 
 **[Technological Solution and Implementation](https://github.com/EBRD-KyrgyzRepublic-ODSMandPAPP/Kyrgyz-Republic-Open-Data-OCDS-Transformation-Analytics/wiki/Technological-Solution-and-Implementation)** 
 
