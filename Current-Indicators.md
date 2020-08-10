@@ -21,7 +21,7 @@ To develop Open Data OCDS Observer the Consultant adopted a proven approach to u
 | List of maps               | None    | 
 | List of KPIs are visualised    | 1) Average number of lots per procedure; 2) Average number of unique subject matters of the procurement per procedure;
 3) Value of published lots (KGS); 4) Number of active contracting authorities; 5) Number of awarded suppliers; 6) Number of successfully concluded lots; 
-7) Procedure of the week; 8) Number of requests for clarification for the seven last days. * [KPI Methodology](https://my.huddle.net/workspace/36712039/files/#/folder/48300113/list)| 
+7) Procedure of the week; 8) Number of requests for clarification for the seven last days. * [KPI Methodology](https://my.huddle.net/workspace/36712039/files/#/folder/48300113/list) | 
 | List of tables displayed               | 1)	TOP-10 Single Source Procurement Procedures; 2)	Procedure of the week;| 
 | Filter parameters | None (all information filtered for 7 active days by default)| 
 | OCDS data required to produce the dashboard              | *[Information about participants](https://standard.open-contracting.org/latest/en/schema/reference/#parties); *[The tender section](https://standard.open-contracting.org/latest/en/schema/reference/#tender)
