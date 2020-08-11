@@ -11,7 +11,7 @@
 | OCDS data required to produce the dashboard              | * [Information about participants](https://standard.open-contracting.org/latest/en/schema/reference/#parties) * [Tender section](https://standard.open-contracting.org/latest/en/schema/reference/#tender) * [Award section](https://standard.open-contracting.org/latest/en/schema/reference/#award) * [Contract section](https://standard.open-contracting.org/latest/en/schema/reference/#contract) * [Information about lots](https://extensions.open-contracting.org/en/extensions/lots/v1.1.4/) * [Information about requests for clarification (enquiry)](https://extensions.open-contracting.org/en/extensions/enquiries/v1.1.4/) * [Information about bids](https://extensions.open-contracting.org/en/extensions/bids/v1.1.4/) | 
 | Intended user  | civil society; business; government, procuring entities, suppliers, economic operators, NGO, media | 
 
-_Figure 2 National Public Procurement Portal Observer Statistics._ 
+_Figure 4 National Public Procurement Portal Observer Statistics._ 
 
 ![Observer Statistics](https://github.com/EBRD-KyrgyzRepublic-ODSMandPAPP/Kyrgyz-Republic-Open-Data-OCDS-Transformation-Analytics/blob/master/Images/Observer%20app/Observer_Statistics.png)
 
