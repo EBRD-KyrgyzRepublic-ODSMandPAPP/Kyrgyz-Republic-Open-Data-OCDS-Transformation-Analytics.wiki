@@ -21,9 +21,8 @@ _Figure 1 Planning_
 | List graphs displayed            | 1) Percentage of executed plans; 2) Rrating of regions; 3) Rating of contracting authorities; 3) Rating of subject matters | 
 | List of KPIs are visualised    | 1) Planned value, 2) Lots value, 3) Percentage of plan execution * [KPI Methodology](https://my.huddle.net/workspace/36712039/files/#/folder/48300113/list) | 
 | List of tables displayed               | None | 
-| Filter parameters | 1) Budget year; 2) Date; 3) Region; 4) Subject matter; 5) Plan type; 6) Plan status; 7) Lots status; 8) Contracting authority; 9) Object of expenditure, 10) Account, S11) Subject matter of the procurement | 
-| OCDS data required to produce the dashboard              | * [Information about participants](https://standard.open-contracting.org/latest/en/schema/reference/#parties)  * [Tender section](https://standard.open-contracting.org/latest/en/schema/reference/#tender) * [Information about lots](https://extensions.open-contracting.org/en/extensions/lots/v1.1.4/)
-* [Award section](https://standard.open-contracting.org/latest/en/schema/reference/#award) * [Planning section](https://standard.open-contracting.org/latest/en/schema/reference/#planning) with additional information on plans (extended localized scheme) | 
+| Filter parameters | 1) Budget year; 2) Date; 3) Region; 4) Subject matter; 5) Plan type; 6) Plan status; 7) Lots status; 8) Contracting authority; 9) Object of expenditure, 10) Account, 11) Subject matter of the procurement | 
+| OCDS data required to produce the dashboard              | * [Information about participants](https://standard.open-contracting.org/latest/en/schema/reference/#parties)  * [Tender section](https://standard.open-contracting.org/latest/en/schema/reference/#tender) * [Information about lots](https://extensions.open-contracting.org/en/extensions/lots/v1.1.4/) * [Award section](https://standard.open-contracting.org/latest/en/schema/reference/#award) * [Planning section](https://standard.open-contracting.org/latest/en/schema/reference/#planning) with additional information on plans (extended localized scheme) | 
 | Intended user  | professional users, policymakers, the government | 
 
 _Figure 2 Plan execution_
