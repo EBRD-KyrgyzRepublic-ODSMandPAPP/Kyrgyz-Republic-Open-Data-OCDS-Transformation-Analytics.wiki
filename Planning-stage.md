@@ -11,7 +11,7 @@
 | OCDS data required to produce the dashboard              | * [Information about participants](https://standard.open-contracting.org/latest/en/schema/reference/#parties) * [Planning section](https://standard.open-contracting.org/latest/en/schema/reference/#planning) with additional information on plans (extended localized scheme) | 
 | Intended user  | professional users, policymakers, the government | 
 
-_Figure 1 Planning_
+_Figure 9 Planning_
 
 ![Planning](https://github.com/EBRD-KyrgyzRepublic-ODSMandPAPP/Kyrgyz-Republic-Open-Data-OCDS-Transformation-Analytics/blob/master/Images/Explorer%20app/Planning.png)
 
@@ -25,7 +25,7 @@ _Figure 1 Planning_
 | OCDS data required to produce the dashboard              | * [Information about participants](https://standard.open-contracting.org/latest/en/schema/reference/#parties)  * [Tender section](https://standard.open-contracting.org/latest/en/schema/reference/#tender) * [Information about lots](https://extensions.open-contracting.org/en/extensions/lots/v1.1.4/) * [Award section](https://standard.open-contracting.org/latest/en/schema/reference/#award) * [Planning section](https://standard.open-contracting.org/latest/en/schema/reference/#planning) with additional information on plans (extended localized scheme) | 
 | Intended user  | professional users, policymakers, the government | 
 
-_Figure 2 Plan execution_
+_Figure 10 Plan execution_
 
 ![Plan execution](https://github.com/EBRD-KyrgyzRepublic-ODSMandPAPP/Kyrgyz-Republic-Open-Data-OCDS-Transformation-Analytics/blob/master/Images/Explorer%20app/Plan%20execution.png)
 
@@ -39,6 +39,6 @@ _Figure 2 Plan execution_
 | OCDS data required to produce the dashboard              | * [Information about participants](https://standard.open-contracting.org/latest/en/schema/reference/#parties) * [Planning section](https://standard.open-contracting.org/latest/en/schema/reference/#planning) with additional information on plans (extended localized scheme) | 
 | Intended user  | professional users, policymakers, the government | 
 
-_Figure 3 Plan lines_
+_Figure 11 Plan lines_
 
 ![Plan lines](https://github.com/EBRD-KyrgyzRepublic-ODSMandPAPP/Kyrgyz-Republic-Open-Data-OCDS-Transformation-Analytics/blob/master/Images/Explorer%20app/Plan%20lines.png)
