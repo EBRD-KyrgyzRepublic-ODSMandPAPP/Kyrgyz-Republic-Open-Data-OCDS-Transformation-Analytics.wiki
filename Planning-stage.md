@@ -28,3 +28,17 @@ _Figure 1 Planning_
 _Figure 2 Plan execution_
 
 ![Plan execution](https://github.com/EBRD-KyrgyzRepublic-ODSMandPAPP/Kyrgyz-Republic-Open-Data-OCDS-Transformation-Analytics/blob/master/Images/Explorer%20app/Plan%20execution.png)
+
+| Dashboard title     | Plan lines | 
+| :---                             |:---                | 
+|Dashboard purpose/problem statement |Tabs are provided to enable individual configuration of research queries into public procurement records about aggregated information on planed subject matters over the selected period |
+| List graphs displayed            | None | 
+| List of KPIs are visualised    | * [KPI Methodology](https://my.huddle.net/workspace/36712039/files/#/folder/48300113/list) | 
+| List of tables displayed               | Plan lines | 
+| Filter parameters | 1) Budget year; 2) Region of contracting authority; 3) Contracting authority; 4) Subject matter of the procurement | 
+| OCDS data required to produce the dashboard              | * [Information about participants](https://standard.open-contracting.org/latest/en/schema/reference/#parties) * [Planning section](https://standard.open-contracting.org/latest/en/schema/reference/#planning) with additional information on plans (extended localized scheme) | 
+| Intended user  | professional users, policymakers, the government | 
+
+_Figure 3 Plan lines_
+
+![Plan lines](https://github.com/EBRD-KyrgyzRepublic-ODSMandPAPP/Kyrgyz-Republic-Open-Data-OCDS-Transformation-Analytics/blob/master/Images/Explorer%20app/Plan%20lines.png)
