@@ -13,7 +13,7 @@ The data infrastructure includes retrieval of original data, its’ conversion t
 There are main components of the developed data infrastructure:
 * OCDS exporter Extract, Transform and Load (ETL) – is a middleware which carries out the process by which data is extracted from the data source (DB of the ePS), transformed – converted to the OCDS, and loaded to the OCDS database. Figure 2 depicts the ETL process.
 
-Figure 1 The ETL process: extract, transform and load
+_Figure 1 The ETL process: extract, transform and load_
 
 ![Figure 1 The ETL process: extract, transform and load](https://github.com/EBRD-KyrgyzRepublic-ODSMandPAPP/Kyrgyz-Republic-Open-Data-OCDS-Transformation-Analytics/blob/master/Images/ETL.PNG)
 
@@ -21,6 +21,6 @@ Figure 1 The ETL process: extract, transform and load
 * OCDS API for tenders – is a set of definitions and protocol for building and integrating application software. API stands for application programming interface which provides access to the structured, machine-readable OCDS datasets stored in the OCDS database. These datasets cover: planning – budgets, procurement, initiation – tendering notices, specifications, enquires, award – details of a contract award, bidder information; contracts – the final details of a contract;
 * OCDS API for detailed planning – is a set of definitions and protocol for building and integrating application software. It provides access to the structured, machine-readable OCDS datasets for localized detailed information about planning in the Kyrgyz Republic. The information presented in these datasets has not been covered by the OCDS standard, so the project team published it separately from the main datasets. 
 
-Figure 2 High-level data infrastructure architecture 
+_Figure 2 High-level data infrastructure architecture_ 
 
 ![Figure 2 High-level data infrastructure architecture](https://github.com/EBRD-KyrgyzRepublic-ODSMandPAPP/Kyrgyz-Republic-Open-Data-OCDS-Transformation-Analytics/blob/master/Images/Data%20infrastructure.png)
