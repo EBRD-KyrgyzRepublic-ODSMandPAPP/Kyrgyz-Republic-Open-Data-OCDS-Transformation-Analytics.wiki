@@ -7,8 +7,8 @@
 | List of KPIs are visualised    | 1) Number of procedures; 2) Number of lots; 3) Lots value; 4) Number of CA, 5) Number of bidders; 6) Contracts value; 7) Number of contracts; 8) Total price reduction;9) Percentage of price reduction * [KPI Methodology](https://my.huddle.net/workspace/36712039/files/#/folder/48300113/list)| 
 | List of tables displayed               | None | 
 | Filter parameters | 1) Date; 2) Lots value; 3) Total price reduction; 4) Language selection | 
-| OCDS data required to produce the dashboard              | * [Information about participants](https://standard.open-contracting.org/latest/en/schema/reference/#parties) *[Tender section](https://standard.open-contracting.org/latest/en/schema/reference/#tender
-Information about lots: https://extensions.open-contracting.org/en/extensions/lots/v1.1.4/) * [Award section](https://standard.open-contracting.org/latest/en/schema/reference/#award) * [Information on bids submitted](https://extensions.open-contracting.org/en/extensions/bids/v1.1.4/)| 
+| OCDS data required to produce the dashboard              | * [Information about participants](https://standard.open-contracting.org/latest/en/schema/reference/#parties) * [Tender section](https://standard.open-contracting.org/latest/en/schema/reference/#tender)
+* [Information about lots](https://extensions.open-contracting.org/en/extensions/lots/v1.1.4/) * [Award section](https://standard.open-contracting.org/latest/en/schema/reference/#award) * [Information on bids submitted](https://extensions.open-contracting.org/en/extensions/bids/v1.1.4/)| 
 | Intended user  | professional users, policymakers, the government | 
 
 _Figure 12 Procedures Analysis_
