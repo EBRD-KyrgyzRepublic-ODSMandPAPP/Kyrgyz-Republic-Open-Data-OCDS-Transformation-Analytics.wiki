@@ -3,7 +3,7 @@
 | Dashboard title     | Procedures Analysis | 
 | :---                             |:---                | 
 |Dashboard purpose/problem statement |Dashboard contains basic KPIs, which reflect the state of play of public procurement in Kyrgyzstan in statistical terms |
-| List graphs displayed            | 1) Buyer rating; 2) Bidder rating; 3) Dynamics; 4) Procedures types; 5) Procedure statuses;6) Subject matter of the Procurement | 
+| List graphs displayed            | 1) Buyer rating; 2) Bidder rating; 3) Dynamics; 4) Procedures types; 5) Procedure statuses; 6) Subject matter of the Procurement | 
 | List of KPIs are visualised    | 1) Number of procedures; 2) Number of lots; 3) Lots value; 4) Number of CA, 5) Number of bidders; 6) Contracts value; 7) Number of contracts; 8) Total price reduction;9) Percentage of price reduction * [KPI Methodology](https://my.huddle.net/workspace/36712039/files/#/folder/48300113/list)| 
 | List of tables displayed               | None | 
 | Filter parameters | 1) Date; 2) Lots value; 3) Total price reduction; 4) Language selection | 
