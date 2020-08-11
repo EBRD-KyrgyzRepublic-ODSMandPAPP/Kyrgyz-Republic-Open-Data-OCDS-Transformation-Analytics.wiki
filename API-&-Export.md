@@ -12,7 +12,7 @@
 | OCDS data required to produce the dashboard              | *[OCDS introduction](https://standard.open-contracting.org/latest/en/getting_started/) | 
 | Intended user  | civil society; business; government, procuring entities, suppliers, economic operators, NGO, media | 
 
-_Figure 6 National Public Procurement Portal Observer API & Export._ 
+_Figure 8 National Public Procurement Portal Observer API & Export._ 
 
 ![Observer SAPI & Export](https://github.com/EBRD-KyrgyzRepublic-ODSMandPAPP/Kyrgyz-Republic-Open-Data-OCDS-Transformation-Analytics/blob/master/Images/Observer%20app/Observer_API.png)
 
