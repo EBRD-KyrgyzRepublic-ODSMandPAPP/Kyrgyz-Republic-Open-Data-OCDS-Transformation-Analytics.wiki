@@ -11,7 +11,7 @@
 | OCDS data required to produce the dashboard              | * [Information about participants](https://standard.open-contracting.org/latest/en/schema/reference/#parties) * [Tender section](https://standard.open-contracting.org/latest/en/schema/reference/#tender) * [Information about lots](https://extensions.open-contracting.org/en/extensions/lots/v1.1.4/) * [Award section](https://standard.open-contracting.org/latest/en/schema/reference/#award) * [Information on bids submitted](https://extensions.open-contracting.org/en/extensions/bids/v1.1.4/) * [Contract section](https://standard.open-contracting.org/latest/en/schema/reference/#contract) | 
 | Intended user  | professional users, policymakers, the government | 
 
-_Figure 12 Contracts_
+_Figure 22 Contracts_
 
 ![Contracts ](https://github.com/EBRD-KyrgyzRepublic-ODSMandPAPP/Kyrgyz-Republic-Open-Data-OCDS-Transformation-Analytics/blob/master/Images/Explorer%20app/Contracts.png)
 
@@ -27,6 +27,6 @@ _Figure 12 Contracts_
 | OCDS data required to produce the dashboard              | * [Information about participants](https://standard.open-contracting.org/latest/en/schema/reference/#parties) * [Tender section](https://standard.open-contracting.org/latest/en/schema/reference/#tender) * [Information about lots](https://extensions.open-contracting.org/en/extensions/lots/v1.1.4/) * [Award section](https://standard.open-contracting.org/latest/en/schema/reference/#award) * [Information on bids submitted](https://extensions.open-contracting.org/en/extensions/bids/v1.1.4/) * [Contract section](https://standard.open-contracting.org/latest/en/schema/reference/#contract) | 
 | Intended user  | professional users, policymakers, the government | 
 
-_Figure 12 Contract conditions_
+_Figure 23 Contract conditions_
 
 ![Contract conditions](https://github.com/EBRD-KyrgyzRepublic-ODSMandPAPP/Kyrgyz-Republic-Open-Data-OCDS-Transformation-Analytics/blob/master/Images/Explorer%20app/ProcedureConditions-Contract%20conditions.png)
