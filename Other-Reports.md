@@ -14,3 +14,4 @@
 _Figure 12 Eurasian Economic Commission reports_
 
 ![Eurasian Economic Commission reports](https://github.com/EBRD-KyrgyzRepublic-ODSMandPAPP/Kyrgyz-Republic-Open-Data-OCDS-Transformation-Analytics/blob/master/Images/Explorer%20app/EEC-0102.png)
+![Eurasian Economic Commission reports](https://github.com/EBRD-KyrgyzRepublic-ODSMandPAPP/Kyrgyz-Republic-Open-Data-OCDS-Transformation-Analytics/blob/master/Images/Explorer%20app/ECC%2003%3D08.png)
