@@ -15,3 +15,51 @@ _Figure 12 Eurasian Economic Commission reports_
 
 ![Eurasian Economic Commission reports](https://github.com/EBRD-KyrgyzRepublic-ODSMandPAPP/Kyrgyz-Republic-Open-Data-OCDS-Transformation-Analytics/blob/master/Images/Explorer%20app/EEC-0102.png)
 ![Eurasian Economic Commission reports](https://github.com/EBRD-KyrgyzRepublic-ODSMandPAPP/Kyrgyz-Republic-Open-Data-OCDS-Transformation-Analytics/blob/master/Images/Explorer%20app/ECC%2003%3D08.png)
+
+| Dashboard title     | Data tabs: Procedures, Lots, Contracting Authorities, Bidders, Awarded Suppliers, Contractors and Service Providers, Contracts, Plans | 
+| :---                             |:---                | 
+|Dashboard purpose/problem statement |Tabs are provided to enable individual configuration of research queries into public procurement records and reporting |
+| List graphs displayed            | None | 
+| List of KPIs are visualised    | * [KPI Methodology](https://my.huddle.net/workspace/36712039/files/#/folder/48300113/list)| 
+| List of tables displayed               | 1) Procedures table; 2) Procedures table for reporting; 3) Lots table; 4) Lots table for reporting; 5) Contract table; 6) Plan table | 
+| Filter parameters | 1)  Date; 2) Year; 3) Months;4 ) Lot statuses; 5) Competitive; 6) Non-competitive. | 
+| OCDS data required to produce the dashboard              | * [Information about participants](https://standard.open-contracting.org/latest/en/schema/reference/#parties) * [Tender section](https://standard.open-contracting.org/latest/en/schema/reference/#tender) * [Information about lots](https://extensions.open-contracting.org/en/extensions/lots/v1.1.4/) * [Award section](https://standard.open-contracting.org/latest/en/schema/reference/#award) * [Information on bids submitted](https://extensions.open-contracting.org/en/extensions/bids/v1.1.4/) * [Contract section](https://standard.open-contracting.org/latest/en/schema/reference/#contract) | 
+| Intended user  | professional users, policymakers, the government | 
+
+_Figure 12 Procedure table_
+
+![Procedure table](https://github.com/EBRD-KyrgyzRepublic-ODSMandPAPP/Kyrgyz-Republic-Open-Data-OCDS-Transformation-Analytics/blob/master/Images/Explorer%20app/Tender%20table.png)
+
+_Figure 12 Procedure table for reporting_
+
+![Procedure table for reporting](https://github.com/EBRD-KyrgyzRepublic-ODSMandPAPP/Kyrgyz-Republic-Open-Data-OCDS-Transformation-Analytics/blob/master/Images/Explorer%20app/Tender%20for%20reporting.png)
+
+_Figure 12 Lots table_
+
+![Lots table](https://github.com/EBRD-KyrgyzRepublic-ODSMandPAPP/Kyrgyz-Republic-Open-Data-OCDS-Transformation-Analytics/blob/master/Images/Explorer%20app/Lots%20table.png)
+
+_Figure 12 Lots table for reporting_
+
+![Lots table for reporting](https://github.com/EBRD-KyrgyzRepublic-ODSMandPAPP/Kyrgyz-Republic-Open-Data-OCDS-Transformation-Analytics/blob/master/Images/Explorer%20app/Lots%20for%20reporting.png)
+
+_Figure 12 Contracts table_
+
+![Contracts table](https://github.com/EBRD-KyrgyzRepublic-ODSMandPAPP/Kyrgyz-Republic-Open-Data-OCDS-Transformation-Analytics/blob/master/Images/Explorer%20app/Contracts%20tab.png)
+
+_Figure 12 Plan table_
+
+![Plan table](https://github.com/EBRD-KyrgyzRepublic-ODSMandPAPP/Kyrgyz-Republic-Open-Data-OCDS-Transformation-Analytics/blob/master/Images/Explorer%20app/Plan%20Table.png)
+
+| Dashboard title     | Data quality issues | 
+| :---                             |:---                | 
+|Dashboard purpose/problem statement |Identifies procurement procedures with poor quality information provided by contracting authorities during public procurement procedures. This information helps identify problems at contracting authority level assist contracting authorities to overcome data quality |
+| List graphs displayed            | 1) Procedure type; 2) Buyer rating; 3) Issue type; 4) Dynamics | 
+| List of KPIs are visualised    | 1) Number of problematic procedures * [KPI Methodology](https://my.huddle.net/workspace/36712039/files/#/folder/48300113/list)| 
+| List of tables displayed               | Procedures with poor data quality | 
+| Filter parameters | None | 
+| OCDS data required to produce the dashboard              | * [Information about participants](https://standard.open-contracting.org/latest/en/schema/reference/#parties) * [Tender section](https://standard.open-contracting.org/latest/en/schema/reference/#tender) * [Information about lots](https://extensions.open-contracting.org/en/extensions/lots/v1.1.4/) * [Award section](https://standard.open-contracting.org/latest/en/schema/reference/#award) * [Information on bids submitted](https://extensions.open-contracting.org/en/extensions/bids/v1.1.4/) * [Contract section](https://standard.open-contracting.org/latest/en/schema/reference/#contract) | 
+| Intended user  | professional users, policymakers, the government | 
+
+_Figure 12 Data quality issues_
+
+![Data quality issues](https://github.com/EBRD-KyrgyzRepublic-ODSMandPAPP/Kyrgyz-Republic-Open-Data-OCDS-Transformation-Analytics/blob/master/Images/Explorer%20app/Data%20quality.png)
