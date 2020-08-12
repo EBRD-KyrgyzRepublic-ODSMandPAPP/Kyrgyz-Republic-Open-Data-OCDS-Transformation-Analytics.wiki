@@ -11,7 +11,7 @@
 | OCDS data required to produce the dashboard              | * [Information about participants](https://standard.open-contracting.org/latest/en/schema/reference/#parties) * [Tender section](https://standard.open-contracting.org/latest/en/schema/reference/#tender) * [Information about lots](https://extensions.open-contracting.org/en/extensions/lots/v1.1.4/) * [Award section](https://standard.open-contracting.org/latest/en/schema/reference/#award) * [Information on bids submitted](https://extensions.open-contracting.org/en/extensions/bids/v1.1.4/) * [Contract section](https://standard.open-contracting.org/latest/en/schema/reference/#contract) | 
 | Intended user  | professional users, policymakers, the government | 
 
-_Figure 13 Geography of contracting authorities (competitive procedures)_
+_Figure 24 Geography of contracting authorities (competitive procedures)_
 
 ![Geography of contracting authorities (competitive procedures)](https://github.com/EBRD-KyrgyzRepublic-ODSMandPAPP/Kyrgyz-Republic-Open-Data-OCDS-Transformation-Analytics/blob/master/Images/Explorer%20app/Geography%20CA.png)
 
@@ -26,7 +26,7 @@ _Figure 13 Geography of contracting authorities (competitive procedures)_
 | OCDS data required to produce the dashboard              | * [Information about participants](https://standard.open-contracting.org/latest/en/schema/reference/#parties) * [Tender section](https://standard.open-contracting.org/latest/en/schema/reference/#tender) * [Information about lots](https://extensions.open-contracting.org/en/extensions/lots/v1.1.4/) * [Award section](https://standard.open-contracting.org/latest/en/schema/reference/#award) * [Information on bids submitted](https://extensions.open-contracting.org/en/extensions/bids/v1.1.4/) * [Contract section](https://standard.open-contracting.org/latest/en/schema/reference/#contract) | 
 | Intended user  | professional users, policymakers, the government | 
 
-_Figure 14 Geography of bidders (competitive procedures)_
+_Figure 25 Geography of bidders (competitive procedures)_
 
 ![Geography of contracting authorities (competitive procedures)](https://github.com/EBRD-KyrgyzRepublic-ODSMandPAPP/Kyrgyz-Republic-Open-Data-OCDS-Transformation-Analytics/blob/master/Images/Explorer%20app/Geo%20Bidder.png)
 
@@ -40,7 +40,7 @@ _Figure 14 Geography of bidders (competitive procedures)_
 | OCDS data required to produce the dashboard              | * [Information about participants](https://standard.open-contracting.org/latest/en/schema/reference/#parties) * [Tender section](https://standard.open-contracting.org/latest/en/schema/reference/#tender) * [Information about lots](https://extensions.open-contracting.org/en/extensions/lots/v1.1.4/) * [Award section](https://standard.open-contracting.org/latest/en/schema/reference/#award) * [Information on bids submitted](https://extensions.open-contracting.org/en/extensions/bids/v1.1.4/) * [Contract section](https://standard.open-contracting.org/latest/en/schema/reference/#contract) | 
 | Intended user  | professional users, policymakers, the government | 
 
-_Figure 14 Contracting Authority Profile_
+_Figure 26 Contracting Authority Profile_
 
 ![Contracting Authority Profile ](https://github.com/EBRD-KyrgyzRepublic-ODSMandPAPP/Kyrgyz-Republic-Open-Data-OCDS-Transformation-Analytics/blob/master/Images/Explorer%20app/CA%20Profile.png)
 
@@ -54,6 +54,6 @@ _Figure 14 Contracting Authority Profile_
 | OCDS data required to produce the dashboard              | * [Information about participants](https://standard.open-contracting.org/latest/en/schema/reference/#parties) * [Tender section](https://standard.open-contracting.org/latest/en/schema/reference/#tender) * [Information about lots](https://extensions.open-contracting.org/en/extensions/lots/v1.1.4/) * [Award section](https://standard.open-contracting.org/latest/en/schema/reference/#award) * [Information on bids submitted](https://extensions.open-contracting.org/en/extensions/bids/v1.1.4/) * [Contract section](https://standard.open-contracting.org/latest/en/schema/reference/#contract) | 
 | Intended user  | professional users, policymakers, the government | 
 
-_Figure 14 Bidder Profile_
+_Figure 27 Bidder Profile_
 
 ![Bidder Profile](https://github.com/EBRD-KyrgyzRepublic-ODSMandPAPP/Kyrgyz-Republic-Open-Data-OCDS-Transformation-Analytics/blob/master/Images/Explorer%20app/Bidder%20Profile.png)
