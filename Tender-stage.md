@@ -83,3 +83,17 @@ _Figure 16 Rejected bids _
 _Figure 17 Qualification requirements_
 
 ![Qualification requirements](https://github.com/EBRD-KyrgyzRepublic-ODSMandPAPP/Kyrgyz-Republic-Open-Data-OCDS-Transformation-Analytics/blob/master/Images/Explorer%20app/Qualification%20Requirements.png)
+
+| Dashboard title     | Enquiries | 
+| :---                             |:---                | 
+|Dashboard purpose/problem statement |Request for clarification (Enquiries) dashboard presents analytics on the number as well as the statuses of the requests |
+| List graphs displayed            | 1) Buyer rating, procedures rating; 2) Enquiries authors (department/ company); 3) Subject matter (CPV) | 
+| List of KPIs are visualised    | 1) Number of enquiries; 2) Share of unanswered enquires; 3) Average time to answer enquiry * [KPI Methodology](https://my.huddle.net/workspace/36712039/files/#/folder/48300113/list)| 
+| List of tables displayed               | None | 
+| Filter parameters | 1) Unanswered questions only; 2) Date; 3) Number of enquiries; 4) Share of unanswered enquires; 5) Average time to answer enquiry | 
+| OCDS data required to produce the dashboard              | * [Information about participants](https://standard.open-contracting.org/latest/en/schema/reference/#parties) * [Tender section](https://standard.open-contracting.org/latest/en/schema/reference/#tender) * [Information about lots](https://extensions.open-contracting.org/en/extensions/lots/v1.1.4/) * [Information about enquiries](https://extensions.open-contracting.org/en/extensions/enquiries/master/) | 
+| Intended user  | professional users, policymakers, the government | 
+
+_Figure 18 Enquiries_
+
+![Enquiries](https://github.com/EBRD-KyrgyzRepublic-ODSMandPAPP/Kyrgyz-Republic-Open-Data-OCDS-Transformation-Analytics/blob/master/Images/Explorer%20app/Enquiries.png)
