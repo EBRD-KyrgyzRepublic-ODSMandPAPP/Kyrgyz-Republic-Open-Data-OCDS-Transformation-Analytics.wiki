@@ -41,3 +41,33 @@ _Figure 13 Procedure stages_
 _Figure 14 Competition_
 
 ![Competition](https://github.com/EBRD-KyrgyzRepublic-ODSMandPAPP/Kyrgyz-Republic-Open-Data-OCDS-Transformation-Analytics/blob/master/Images/Explorer%20app/Competition.png)
+
+| Dashboard title     | Non-competitive procedures | 
+| :---                             |:---                | 
+|Dashboard purpose/problem statement |Non-competitive procedures dashboard presents information about non-competitive award of public contracts to suppliers identified by contracting authorities without any competition |
+| List graphs displayed            | 1) Buyer rating; 2)  Supplier rating; 3) Subject matter of the procurement; 4) Dynamics | 
+| List of KPIs are visualised    | 1) Number of non-competitive procedures; 2) Contracts value in non-competitive procedures; 3) Sshare of non-competitive procedures; 4) Share of non-competitive procedures by contracts value  * [KPI Methodology](https://my.huddle.net/workspace/36712039/files/#/folder/48300113/list)| 
+| List of tables displayed               | None | 
+| Filter parameters | 1) Date; 2) Buyer only in non-competitive; 3) Supplier only in non-competitive; 4) Nmber of non-competitive procedures; 5) Contracts value in non-competitive procedures; 6) Share of non-competitive procedures; 7) Share of non-competitive procedures by contracts value    | 
+| OCDS data required to produce the dashboard              | * [Information about participants](https://standard.open-contracting.org/latest/en/schema/reference/#parties) * [Tender section](https://standard.open-contracting.org/latest/en/schema/reference/#tender) * [Information about lots](https://extensions.open-contracting.org/en/extensions/lots/v1.1.4/) * [Award section](https://standard.open-contracting.org/latest/en/schema/reference/#award) * [Contract section](https://standard.open-contracting.org/latest/en/schema/reference/#contract) | 
+| Intended user  | professional users, policymakers, the government | 
+
+_Figure 15 Non-competitive procedures_
+
+![Non-competitive procedures](https://github.com/EBRD-KyrgyzRepublic-ODSMandPAPP/Kyrgyz-Republic-Open-Data-OCDS-Transformation-Analytics/blob/master/Images/Explorer%20app/Noncompetitive%20procedures.png)
+
+| Dashboard title     | Rejected bids | 
+| :---                             |:---                | 
+|Dashboard purpose/problem statement |Rejected bid analysis dashboard enables to explore the reasons for the bid rejection as well as dynamics of rejected bids, and to analyse a correlation between rejected bids and the procurement methods |
+| List graphs displayed            | 1) Buyer rating; 2) Bidder rating; 3) Procedure type; 4) Subject matter of the procurement; 5) Dynamics; 6) Subject matter (CPV); 7) Type of procedures | 
+| List of KPIs are visualised    | 1) Number of lots with rejected bids; 2) Value of lots with rejected bids; 3) Number of rejected bids; 4) Average number of rejected bids per lot  * [KPI Methodology](https://my.huddle.net/workspace/36712039/files/#/folder/48300113/list)| 
+| List of tables displayed               | None | 
+| Filter parameters | 1) Data; 2) Number of lots with rejected bids; 3) Value of lots with rejected bids; 4) Nmber of rejected bids; 5) Average number of rejected bids per lot    | 
+| OCDS data required to produce the dashboard              | * [Information about participants](https://standard.open-contracting.org/latest/en/schema/reference/#parties) * [Tender section](https://standard.open-contracting.org/latest/en/schema/reference/#tender) * [Information about lots](https://extensions.open-contracting.org/en/extensions/lots/v1.1.4/) * [Award section](https://standard.open-contracting.org/latest/en/schema/reference/#award) * [Information on bids submitted](https://extensions.open-contracting.org/en/extensions/bids/v1.1.4/) * [Contract section](https://standard.open-contracting.org/latest/en/schema/reference/#contract) | 
+| Intended user  | professional users, policymakers, the government | 
+
+_Figure 16 Rejected bids _
+
+![Rejected bids ](https://github.com/EBRD-KyrgyzRepublic-ODSMandPAPP/Kyrgyz-Republic-Open-Data-OCDS-Transformation-Analytics/blob/master/Images/Explorer%20app/Rejected%20bids.png)
+
+
