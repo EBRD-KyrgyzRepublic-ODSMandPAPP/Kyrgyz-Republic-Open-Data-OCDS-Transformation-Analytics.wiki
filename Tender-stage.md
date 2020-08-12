@@ -97,3 +97,17 @@ _Figure 17 Qualification requirements_
 _Figure 18 Enquiries_
 
 ![Enquiries](https://github.com/EBRD-KyrgyzRepublic-ODSMandPAPP/Kyrgyz-Republic-Open-Data-OCDS-Transformation-Analytics/blob/master/Images/Explorer%20app/Enquiries.png)
+
+| Dashboard title     | Complaints  | 
+| :---                             |:---                | 
+|Dashboard purpose/problem statement |Complaints allow for analysis of the nature of complaint statutes and their types, while also allowing the examination of the correlation between submitted complain and groups of the purchased procurements |
+| List graphs displayed            | 1) Complain status; 2) Complaint type; 3) Bbuyer rating; 4) Complainant rating; 5) Subject matter (CPV); 6) Dynamics | 
+| List of KPIs are visualised    | 1) Number of complaints * [KPI Methodology](https://my.huddle.net/workspace/36712039/files/#/folder/48300113/list)| 
+| List of tables displayed               | None | 
+| Filter parameters | 1) Date; 2) Procurement method | 
+| OCDS data required to produce the dashboard              | * [Information about participants](https://standard.open-contracting.org/latest/en/schema/reference/#parties) * [Tender section](https://standard.open-contracting.org/latest/en/schema/reference/#tender) * [Information about lots](https://extensions.open-contracting.org/en/extensions/lots/v1.1.4/) * [Award section](https://standard.open-contracting.org/latest/en/schema/reference/#award) * [Information on bids submitted](https://extensions.open-contracting.org/en/extensions/bids/v1.1.4/) * [Award complaints](https://github.com/open-contracting/standard/issues/205) | 
+| Intended user  | professional users, policymakers, the government | 
+
+_Figure 12 Complaints_
+
+![Complaints](https://github.com/EBRD-KyrgyzRepublic-ODSMandPAPP/Kyrgyz-Republic-Open-Data-OCDS-Transformation-Analytics/blob/master/Images/Explorer%20app/Complaints.png)
