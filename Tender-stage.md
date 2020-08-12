@@ -63,11 +63,23 @@ _Figure 15 Non-competitive procedures_
 | List of KPIs are visualised    | 1) Number of lots with rejected bids; 2) Value of lots with rejected bids; 3) Number of rejected bids; 4) Average number of rejected bids per lot  * [KPI Methodology](https://my.huddle.net/workspace/36712039/files/#/folder/48300113/list)| 
 | List of tables displayed               | None | 
 | Filter parameters | 1) Data; 2) Number of lots with rejected bids; 3) Value of lots with rejected bids; 4) Nmber of rejected bids; 5) Average number of rejected bids per lot    | 
-| OCDS data required to produce the dashboard              | * [Information about participants](https://standard.open-contracting.org/latest/en/schema/reference/#parties) * [Tender section](https://standard.open-contracting.org/latest/en/schema/reference/#tender) * [Information about lots](https://extensions.open-contracting.org/en/extensions/lots/v1.1.4/) * [Award section](https://standard.open-contracting.org/latest/en/schema/reference/#award) * [Information on bids submitted](https://extensions.open-contracting.org/en/extensions/bids/v1.1.4/) * [Contract section](https://standard.open-contracting.org/latest/en/schema/reference/#contract) | 
-| Intended user  | professional users, policymakers, the government | 
+| OCDS data required to produce the dashboard              | * [Information about participants](https://standard.open-contracting.org/latest/en/schema/reference/#parties) * [Tender section](https://standard.open-contracting.org/latest/en/schema/reference/#tender) * [Information about lots](https://extensions.open-contracting.org/en/extensions/lots/v1.1.4/) * [Information on bids submitted](https://extensions.open-contracting.org/en/extensions/bids/v1.1.4/)  | 
 
 _Figure 16 Rejected bids _
 
 ![Rejected bids ](https://github.com/EBRD-KyrgyzRepublic-ODSMandPAPP/Kyrgyz-Republic-Open-Data-OCDS-Transformation-Analytics/blob/master/Images/Explorer%20app/Rejected%20bids.png)
 
 
+| Dashboard title     | Qualification requirements | 
+| :---                             |:---                | 
+|Dashboard purpose/problem statement |Qualification requirements dashboard allows examining technical and financial aspects of qualification criteria in public tenders |
+| List graphs displayed            | None | 
+| List of KPIs are visualised    | 1) Number of procedures; 2) Number of lots * [KPI Methodology](https://my.huddle.net/workspace/36712039/files/#/folder/48300113/list)| 
+| List of tables displayed               | None | 
+| Filter parameters | 1) Required; 2) Not required   | 
+| OCDS data required to produce the dashboard              | * [Information about participants](https://standard.open-contracting.org/latest/en/schema/reference/#parties) * [Tender section](https://standard.open-contracting.org/latest/en/schema/reference/#tender) * [Information about lots](https://extensions.open-contracting.org/en/extensions/lots/v1.1.4/) | 
+| Intended user  | professional users, policymakers, the government | 
+
+_Figure 17 Qualification requirements_
+
+![Qualification requirements](https://github.com/EBRD-KyrgyzRepublic-ODSMandPAPP/Kyrgyz-Republic-Open-Data-OCDS-Transformation-Analytics/blob/master/Images/Explorer%20app/Qualification%20Requirements.png)
