@@ -136,6 +136,6 @@ _Figure 20 Subject matter analysis(CPV)_
 | OCDS data required to produce the dashboard              | * [Information about participants](https://standard.open-contracting.org/latest/en/schema/reference/#parties) * [Tender section](https://standard.open-contracting.org/latest/en/schema/reference/#tender) * [Information about lots](https://extensions.open-contracting.org/en/extensions/lots/v1.1.4/) * [Award section](https://standard.open-contracting.org/latest/en/schema/reference/#award) * [Information on bids submitted](https://extensions.open-contracting.org/en/extensions/bids/v1.1.4/) * [Contract section](https://standard.open-contracting.org/latest/en/schema/reference/#contract) | 
 | Intended user  | professional users, policymakers, the government | 
 
-_Figure 21 Winner selection _
+_Figure 21 Winner selection_
 
 ![Winner selection ](https://github.com/EBRD-KyrgyzRepublic-ODSMandPAPP/Kyrgyz-Republic-Open-Data-OCDS-Transformation-Analytics/blob/master/Images/Explorer%20app/Winner%20selection.png)
