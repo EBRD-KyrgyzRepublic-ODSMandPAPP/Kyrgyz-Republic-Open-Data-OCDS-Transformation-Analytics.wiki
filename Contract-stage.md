@@ -1,3 +1,5 @@
+## Contract stage
+---
 
 | Dashboard title     | Contracts | 
 | :---                             |:---                | 
