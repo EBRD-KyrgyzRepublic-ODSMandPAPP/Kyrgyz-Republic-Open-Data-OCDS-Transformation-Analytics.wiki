@@ -108,6 +108,20 @@ _Figure 18 Enquiries_
 | OCDS data required to produce the dashboard              | * [Information about participants](https://standard.open-contracting.org/latest/en/schema/reference/#parties) * [Tender section](https://standard.open-contracting.org/latest/en/schema/reference/#tender) * [Information about lots](https://extensions.open-contracting.org/en/extensions/lots/v1.1.4/) * [Award section](https://standard.open-contracting.org/latest/en/schema/reference/#award) * [Information on bids submitted](https://extensions.open-contracting.org/en/extensions/bids/v1.1.4/) * [Award complaints](https://github.com/open-contracting/standard/issues/205) | 
 | Intended user  | professional users, policymakers, the government | 
 
-_Figure 12 Complaints_
+_Figure 19 Complaints_
 
 ![Complaints](https://github.com/EBRD-KyrgyzRepublic-ODSMandPAPP/Kyrgyz-Republic-Open-Data-OCDS-Transformation-Analytics/blob/master/Images/Explorer%20app/Complaints.png)
+
+| Dashboard title     | Subject matter analysis (CPV) | 
+| :---                             |:---                | 
+|Dashboard purpose/problem statement |Market analysis dashboard provides information on how different goods, services, and works have been purchased according to demand in the public sector in the Kyrgyz Republic |
+| List graphs displayed            | 1) Subject matter (CPV); 2) Procedure type; 3) Buyer rating; 4) Bidder rating; 5) Submitted bids | 
+| List of KPIs are visualised    | 1) Number of lots; 3) Lots value * [KPI Methodology](https://my.huddle.net/workspace/36712039/files/#/folder/48300113/list)| 
+| List of tables displayed               | None | 
+| Filter parameters | 1) CPV; 2) Date; 3) Lots value; 4) Number of lots| 
+| OCDS data required to produce the dashboard              | * [Information about participants](https://standard.open-contracting.org/latest/en/schema/reference/#parties) * [Tender section](https://standard.open-contracting.org/latest/en/schema/reference/#tender) * [Information about lots](https://extensions.open-contracting.org/en/extensions/lots/v1.1.4/) * [Award section](https://standard.open-contracting.org/latest/en/schema/reference/#award) * [Information on bids submitted](https://extensions.open-contracting.org/en/extensions/bids/v1.1.4/) | 
+| Intended user  | professional users, policymakers, the government | 
+
+_Figure 20 Subject matter analysis(CPV)_
+
+![Subject matter analysis (CPV)](https://github.com/EBRD-KyrgyzRepublic-ODSMandPAPP/Kyrgyz-Republic-Open-Data-OCDS-Transformation-Analytics/blob/master/Images/Explorer%20app/CPV.png)
