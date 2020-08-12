@@ -1,3 +1,6 @@
+## Parties
+---
+
 | Dashboard title     | Geography of contracting authorities (competitive procedures) | 
 | :---                             |:---                | 
 |Dashboard purpose/problem statement |Geographical location of contracting authorities in public procurement is presented on the dashboard |
