@@ -63,3 +63,29 @@ _Figure 12 Plan table_
 _Figure 12 Data quality issues_
 
 ![Data quality issues](https://github.com/EBRD-KyrgyzRepublic-ODSMandPAPP/Kyrgyz-Republic-Open-Data-OCDS-Transformation-Analytics/blob/master/Images/Explorer%20app/Data%20quality.png)
+
+| Dashboard title     | Report Builder and Selections | 
+| :---                             |:---                | 
+|Dashboard purpose/problem statement |Enable users to customise dashboards by selecting different measures and dimensions to formulate tailor-made report query into the public procurement records |
+| List graphs displayed            | None | 
+| List of KPIs are visualised    | None| 
+| List of tables displayed               | Created by user | 
+| Filter parameters | All filters available in the application | 
+| OCDS data required to produce the dashboard              | * [Information about participants](https://standard.open-contracting.org/latest/en/schema/reference/#parties) * [Tender section](https://standard.open-contracting.org/latest/en/schema/reference/#tender) * [Information about lots](https://extensions.open-contracting.org/en/extensions/lots/v1.1.4/) * [Award section](https://standard.open-contracting.org/latest/en/schema/reference/#award) * [Information on bids submitted](https://extensions.open-contracting.org/en/extensions/bids/v1.1.4/) * [Contract section](https://standard.open-contracting.org/latest/en/schema/reference/#contract) | 
+| Intended user  | professional users, policymakers, the government | 
+
+_Figure 12 Report Builder for procedures and contracts_
+
+![Report Builder for procedures and contracts](https://github.com/EBRD-KyrgyzRepublic-ODSMandPAPP/Kyrgyz-Republic-Open-Data-OCDS-Transformation-Analytics/blob/master/Images/Explorer%20app/Report%20builder.png)
+
+_Figure 12 Report Builder for plans_
+
+![Report Builder for plan](https://github.com/EBRD-KyrgyzRepublic-ODSMandPAPP/Kyrgyz-Republic-Open-Data-OCDS-Transformation-Analytics/blob/master/Images/Explorer%20app/Report%20builder%20plan.png)
+
+_Figure 12 Selection for procedures_
+
+![Selection for procedures](https://github.com/EBRD-KyrgyzRepublic-ODSMandPAPP/Kyrgyz-Republic-Open-Data-OCDS-Transformation-Analytics/blob/master/Images/Explorer%20app/Selection.png)
+
+_Figure 12 Selection for plans_
+
+![Selection for plans](https://github.com/EBRD-KyrgyzRepublic-ODSMandPAPP/Kyrgyz-Republic-Open-Data-OCDS-Transformation-Analytics/blob/master/Images/Explorer%20app/Selection%20plan.png)
