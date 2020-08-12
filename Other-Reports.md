@@ -100,6 +100,6 @@ _Figure 12 Selection for plans_
 | OCDS data required to produce the dashboard              | None | 
 | Intended user  | professional users | 
 
-_Figure 12 Data validation _
+_Figure 12 Data validation_
 
 ![Data validation](https://github.com/EBRD-KyrgyzRepublic-ODSMandPAPP/Kyrgyz-Republic-Open-Data-OCDS-Transformation-Analytics/blob/master/Images/Explorer%20app/Data%20validation.png)
