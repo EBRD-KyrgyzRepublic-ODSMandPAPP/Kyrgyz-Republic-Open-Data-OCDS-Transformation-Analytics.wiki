@@ -74,7 +74,7 @@ _Figure 16 Rejected bids _
 | :---                             |:---                | 
 |Dashboard purpose/problem statement |Qualification requirements dashboard allows examining technical and financial aspects of qualification criteria in public tenders |
 | List graphs displayed            | None | 
-| List of KPIs are visualised    | 1) Number of procedures; 2) Number of lots * [KPI Methodology](https://my.huddle.net/workspace/36712039/files/#/folder/48300113/list)| 
+| List of KPIs are visualised    | 1) Number of procedures; 2) Number of lots; 3) Lots value * [KPI Methodology](https://my.huddle.net/workspace/36712039/files/#/folder/48300113/list)| 
 | List of tables displayed               | None | 
 | Filter parameters | 1) Required; 2) Not required   | 
 | OCDS data required to produce the dashboard              | * [Information about participants](https://standard.open-contracting.org/latest/en/schema/reference/#parties) * [Tender section](https://standard.open-contracting.org/latest/en/schema/reference/#tender) * [Information about lots](https://extensions.open-contracting.org/en/extensions/lots/v1.1.4/) | 
