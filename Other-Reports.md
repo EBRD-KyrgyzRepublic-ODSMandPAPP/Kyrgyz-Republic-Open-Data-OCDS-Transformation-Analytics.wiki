@@ -97,7 +97,7 @@ _Figure 12 Selection for plans_
 | List of KPIs are visualised    | 1) Total number of procedures in the ePS; 2) Total number of procedures in the OCDS DB; 3) Total number of procedures in the analytical module; 4) Total number of plans in the ePS; 5) Total number of plans in the OCDS DB; 6) Total number of plans in the analytical module; 7) Total number of contracts in the ePS; 8) Total number of contracts in the OCDS DB; 9) Total number of contracts in the analytical module  * [KPI Methodology](https://my.huddle.net/workspace/36712039/files/#/folder/48300113/list)| 
 | List of tables displayed               | Tables of procedure/plan/contract ids | 
 | Filter parameters | None | 
-| OCDS data required to produce the dashboard              | * [Information about participants](https://standard.open-contracting.org/latest/en/schema/reference/#parties) * [Tender section](https://standard.open-contracting.org/latest/en/schema/reference/#tender) * [Information about lots](https://extensions.open-contracting.org/en/extensions/lots/v1.1.4/) * [Award section](https://standard.open-contracting.org/latest/en/schema/reference/#award) * [Information on bids submitted](https://extensions.open-contracting.org/en/extensions/bids/v1.1.4/) * [Contract section](https://standard.open-contracting.org/latest/en/schema/reference/#contract) | 
+| OCDS data required to produce the dashboard              | None | 
 | Intended user  | professional users | 
 
 _Figure 12 Data validation _
