@@ -65,7 +65,7 @@ _Figure 15 Non-competitive procedures_
 | Filter parameters | 1) Data; 2) Number of lots with rejected bids; 3) Value of lots with rejected bids; 4) Nmber of rejected bids; 5) Average number of rejected bids per lot    | 
 | OCDS data required to produce the dashboard              | * [Information about participants](https://standard.open-contracting.org/latest/en/schema/reference/#parties) * [Tender section](https://standard.open-contracting.org/latest/en/schema/reference/#tender) * [Information about lots](https://extensions.open-contracting.org/en/extensions/lots/v1.1.4/) * [Information on bids submitted](https://extensions.open-contracting.org/en/extensions/bids/v1.1.4/)  | 
 
-_Figure 16 Rejected bids _
+_Figure 16 Rejected bids_
 
 ![Rejected bids ](https://github.com/EBRD-KyrgyzRepublic-ODSMandPAPP/Kyrgyz-Republic-Open-Data-OCDS-Transformation-Analytics/blob/master/Images/Explorer%20app/Rejected%20bids.png)
 
