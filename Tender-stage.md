@@ -125,3 +125,17 @@ _Figure 19 Complaints_
 _Figure 20 Subject matter analysis(CPV)_
 
 ![Subject matter analysis (CPV)](https://github.com/EBRD-KyrgyzRepublic-ODSMandPAPP/Kyrgyz-Republic-Open-Data-OCDS-Transformation-Analytics/blob/master/Images/Explorer%20app/CPV.png)
+
+| Dashboard title     | Winner selection | 
+| :---                             |:---                | 
+|Dashboard purpose/problem statement |Awardee/Winner selection dashboard presents information about the evaluation process in public tenders. This dashboard informs on the number of disqualified bidders and rejected technical proposals and duration of evaluation to help evaluate the efficiency of the awarding process |
+| List graphs displayed            | 1) Subject matter (CPV); 2) Number of awards; 3) Buyer rating; 4) Bidder rating; 5) Dynamics | 
+| List of KPIs are visualised    | 1) Number of awards; 2) Number of awarded lots; 3) Value of awarded lots  * [KPI Methodology](https://my.huddle.net/workspace/36712039/files/#/folder/48300113/list)| 
+| List of tables displayed               | None | 
+| Filter parameters | 1) Number of awards; 2) Number of awarded lots; 3) Value of awarded lots; 4) Date  | 
+| OCDS data required to produce the dashboard              | * [Information about participants](https://standard.open-contracting.org/latest/en/schema/reference/#parties) * [Tender section](https://standard.open-contracting.org/latest/en/schema/reference/#tender) * [Information about lots](https://extensions.open-contracting.org/en/extensions/lots/v1.1.4/) * [Award section](https://standard.open-contracting.org/latest/en/schema/reference/#award) * [Information on bids submitted](https://extensions.open-contracting.org/en/extensions/bids/v1.1.4/) * [Contract section](https://standard.open-contracting.org/latest/en/schema/reference/#contract) | 
+| Intended user  | professional users, policymakers, the government | 
+
+_Figure 21 Winner selection _
+
+![Winner selection ](https://github.com/EBRD-KyrgyzRepublic-ODSMandPAPP/Kyrgyz-Republic-Open-Data-OCDS-Transformation-Analytics/blob/master/Images/Explorer%20app/Winner%20selection.png)
