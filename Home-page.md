@@ -14,8 +14,9 @@
 |  List of tables displayed   | 1) Table of procedures | 
 |  List of maps               | None    | 
 |  List of KPIs are visualised    | 1)	Evaluated procedures, 2) Procedures with risk, 3) Share of risky procedures, 4)	Procedures, 5)	Number of red-flag indicators, 6) Number of raised red-flag indicators, 7) Number of contracting authorities, 8) Number of contracting authorities with risky procedures, 9)	Selected procedures, 10) Selected risky procedures, 11)	Selected contracting authorities, 12)	Selected red flags indicators
- * [Red-flags indicators methodology](https://my.huddle.net/workspace/36712039/files/#/folder/48300113/list) | 
+ * [Red-flags indicators methodology](https://my.huddle.net/workspace/36712039/files/#/folder/48300113/list)  | 
 | List of tables displayed | 1)	TOP-10 Single Source Procurement Procedures; 2)	Procedure of the week; | 
+
 | Filter parameters | 1) Period: from date to date; 2) Contracting authority: ID, name, region; 3) Procedure: ID, procurement method, procedure status, procedure with complaints; 4) Subject-matter of the procurement: CPV; 5) Risk: risk type, risk level,  red-flags indicator  | 
 | OCDS data required to produce the dashboard  | * [Information about participants](https://standard.open-contracting.org/latest/en/schema/reference/#parties); * [The tender section](https://standard.open-contracting.org/latest/en/schema/reference/#tender); *[The award section](https://standard.open-contracting.org/latest/en/schema/reference/#award); * [The contract section](https://standard.open-contracting.org/latest/en/schema/reference/#contract); * [Information about lots](https://extensions.open-contracting.org/en/extensions/lots/v1.1.4/); *[Information about requests for clarification (enquiry)](https://extensions.open-contracting.org/en/extensions/enquiries/v1.1.4/); * [Information about bids](https://extensions.open-contracting.org/en/extensions/bids/v1.1.4/) * [Contract section](https://standard.open-contracting.org/latest/en/schema/reference/#contract) | 
 | Intended user  | the government | 
