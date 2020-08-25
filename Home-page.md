@@ -19,6 +19,6 @@
 | OCDS data required to produce the dashboard  | * [Information about participants](https://standard.open-contracting.org/latest/en/schema/reference/#parties); * [The tender section](https://standard.open-contracting.org/latest/en/schema/reference/#tender); *[The award section](https://standard.open-contracting.org/latest/en/schema/reference/#award); * [The contract section](https://standard.open-contracting.org/latest/en/schema/reference/#contract); * [Information about lots](https://extensions.open-contracting.org/en/extensions/lots/v1.1.4/); *[Information about requests for clarification (enquiry)](https://extensions.open-contracting.org/en/extensions/enquiries/v1.1.4/); * [Information about bids](https://extensions.open-contracting.org/en/extensions/bids/v1.1.4/) * [Contract section](https://standard.open-contracting.org/latest/en/schema/reference/#contract) | 
 | Intended user  | the government | 
 
-_Figure 3 Open Data OCDS red flags monitoring application - Home page_
+_Figure 41 Open Data OCDS red flags monitoring application - Home page_
 
 ![Home page](https://github.com/EBRD-KyrgyzRepublic-ODSMandPAPP/Kyrgyz-Republic-Open-Data-OCDS-Transformation-Analytics/blob/master/Images/Open%20Data%20OCDS%20red%20flags%20monitoring%20app/Home%20page_Open%20Data%20OCDS%20red%20flags%20monitoring%20tool.png)
