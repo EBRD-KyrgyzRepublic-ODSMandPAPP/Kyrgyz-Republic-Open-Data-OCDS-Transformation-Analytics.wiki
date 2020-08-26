@@ -11,5 +11,13 @@
 
 _Figure 5 Observer-Data storytelling - International participation_ 
 
-![](https://github.com/EBRD-KyrgyzRepublic-ODSMandPAPP/Kyrgyz-Republic-Open-Data-OCDS-Transformation-Analytics/blob/master/Images/Observer%20app/Observer_Statistics.png)
+![International participation](https://github.com/EBRD-KyrgyzRepublic-ODSMandPAPP/Kyrgyz-Republic-Open-Data-OCDS-Transformation-Analytics/blob/master/Images/Observer%20app/Observer_Data%20Storytelling_International%20participation%20.png)
+
+_Figure 6 Observer-Data storytelling - What do people buy in your region?_ 
+
+![What do people buy in your region](https://github.com/EBRD-KyrgyzRepublic-ODSMandPAPP/Kyrgyz-Republic-Open-Data-OCDS-Transformation-Analytics/blob/master/Images/Observer%20app/Observer_Data%20Storytelling_What%20do%20people%20buy%20in%20your%20region.png)
+
+_Figure 7 Observer-Data storytelling - Plan and procure_ 
+
+![Plan and procure](https://github.com/EBRD-KyrgyzRepublic-ODSMandPAPP/Kyrgyz-Republic-Open-Data-OCDS-Transformation-Analytics/blob/master/Images/Observer%20app/Observer_Data%20Storytelling_Plan%20and%20procure.png)
 
