@@ -13,5 +13,5 @@
 
 _Figure 4 National Public Procurement Portal Observer Statistics._ 
 
-![Observer Statistics](https://github.com/EBRD-KyrgyzRepublic-ODSMandPAPP/Kyrgyz-Republic-Open-Data-OCDS-Transformation-Analytics/blob/master/Images/Observer%20app/Observer_Statistics.png)
+![Observer Statistics](https://github.com/EBRD-KyrgyzRepublic-ODSMandPAPP/Kyrgyz-Republic-Open-Data-OCDS-Transformation-Analytics/blob/master/Images/Observer%20app/Observer_Statistics_.png)
 
