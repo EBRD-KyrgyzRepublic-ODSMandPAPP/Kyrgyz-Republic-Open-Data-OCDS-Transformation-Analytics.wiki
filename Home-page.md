@@ -4,7 +4,7 @@
 
 *The Open Data OCDS red flags monitoring application* is accessible to the public procurement unit of the Public Procurement Department with access control permissions, to ensure that each type of user has access to the appropriate level of public procurement information. The application detects irregularities in the public procurement procedures using algorithms based on indicators i.e. red flags.  A mix of indicators, preferably pointing in the same direction, will increase the probability that a case may indeed be corrupt (or non-corrupt). However, it will remain a probability unless there is a verdict that, in a particular case, corrupt behaviour or act has been proven beyond any reasonable doubt. The Open Data OCDS red flags monitoring application only points out to irregularities and cannot be used in isolation to judge that case is corrupt or non-corrupt. 
 
-The detailed information about red flag indicators, including their description, calculations, and data utilised, is presented in the Methodology for implemented red flag indicators and [the Read the Docs resource](https://kgz-indicators-docs.readthedocs.io/en/latest/). 
+The detailed information about the red flag indicators, including their description, calculations, and data utilised, is presented in the Methodology for implemented red flag indicators and [the Read the Docs resource](https://kgz-indicators-docs.readthedocs.io/en/latest/). 
 
 --------
 
