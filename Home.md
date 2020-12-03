@@ -46,6 +46,7 @@ The EBRD-developed vision to achieve these objectives contains two primary point
 ---
 
 * [GitHub repository](https://github.com/EBRD-KyrgyzRepublic-ODSMandPAPP/Kyrgyz-Republic-Open-Data-OCDS-Transformation-Analytics)
-* [Summary case study](https://github.com/EBRD-KyrgyzRepublic-ODSMandPAPP/Kyrgyz-Republic-Open-Data-OCDS-Transformation-Analytics)
+* [Summary case study](https://github.com/EBRD-KyrgyzRepublic-ODSMandPAPP/Kyrgyz-Republic-Open-Data-OCDS-Transformation-Analytics/blob/master/SUMMARY_CASE%20STUDY_KYRGYZ_REPUBLIC_Public_Procurement_Monitoring_and_Reporting_Module_OCT%202020%20C48130.pptx)
+* [Detailed case study](https://github.com/EBRD-KyrgyzRepublic-ODSMandPAPP/Kyrgyz-Republic-Open-Data-OCDS-Transformation-Analytics/blob/master/DETAILED_CASE%20STUDY_KYRGYZ_REPUBLIC_PUBLIC%20PROCUREMENT%20REPORTING%20MODULE_C48130.docx)
 
 
